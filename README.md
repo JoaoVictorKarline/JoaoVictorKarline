@@ -1,6 +1,6 @@
 # Hi, I'm João Victor Knob 👋
 
-**Network Security Engineer** based in Curitiba, Brazil · open to **remote** roles (UTC-3, overlaps with US and EU business hours).
+**Network Security Engineer** based in Curitiba, Brazil.
 
 I secure enterprise networks built on **Fortinet**: FortiGate hardening and audits, SD-WAN, IPsec VPN, and security operations with SIEM. Before that I led a SOC team, building detection rules and playbooks for 20+ customers.
 
