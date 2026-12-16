@@ -17,7 +17,7 @@ I secure enterprise networks built on **Fortinet**: FortiGate hardening and audi
 
 ### 📊 In numbers
 
-- 100+ FortiGates and 50+ customers supported · 30+ security assessments
+- 50+ FortiGates and 50+ customers supported · 30+ security assessments
 - SOC technical lead: 5-person team, 400+ tickets/week, 600+ detection rules, 60+ playbooks
 
 ### 🎓 Certifications
